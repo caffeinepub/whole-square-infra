@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Luxury warm neutral palette */
+    /* Background: soft cream #F7F1E8 */
+    --background: 0.955 0.018 80;
+    /* Card: warm beige #EFE3D6 */
+    --card: 0.921 0.025 75;
+    --card-foreground: 0.218 0.012 60;
+    --popover: 0.955 0.018 80;
+    --popover-foreground: 0.218 0.012 60;
+    /* Foreground: charcoal #2A2724 */
+    --foreground: 0.218 0.012 60;
+    /* Primary: charcoal */
+    --primary: 0.218 0.012 60;
+    --primary-foreground: 0.955 0.018 80;
+    /* Secondary: warm beige */
+    --secondary: 0.921 0.025 75;
+    --secondary-foreground: 0.218 0.012 60;
+    /* Muted: light warm gray */
+    --muted: 0.94 0.015 78;
+    --muted-foreground: 0.505 0.018 65;
+    /* Accent: taupe/gold #B9A187 */
+    --accent: 0.703 0.04 70;
+    --accent-foreground: 0.955 0.018 80;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.022 75;
+    --input: 0.88 0.022 75;
+    --ring: 0.703 0.04 70;
+
+    /* Chart colors */
+    --chart-1: 0.703 0.04 70;
+    --chart-2: 0.638 0.05 65;
+    --chart-3: 0.505 0.018 65;
+    --chart-4: 0.218 0.012 60;
+    --chart-5: 0.921 0.025 75;
+
+    /* Sidebar */
+    --sidebar: 0.955 0.018 80;
+    --sidebar-foreground: 0.218 0.012 60;
+    --sidebar-primary: 0.218 0.012 60;
+    --sidebar-primary-foreground: 0.955 0.018 80;
+    --sidebar-accent: 0.921 0.025 75;
+    --sidebar-accent-foreground: 0.218 0.012 60;
+    --sidebar-border: 0.88 0.022 75;
+    --sidebar-ring: 0.703 0.04 70;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Montserrat", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: "Playfair Display", serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Playfair Display", serif;
+  }
+  .font-body {
+    font-family: "Montserrat", sans-serif;
+  }
+
+  /* Scroll reveal animations */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-left {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  .reveal-right {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
